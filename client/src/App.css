@@ -1,0 +1,357 @@
+/* 全局样式 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 应用布局 */
+.App {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* 导航样式 */
+.navigation {
+  width: 250px;
+  background-color: #282c34;
+  color: white;
+  padding: 20px 0;
+}
+
+.navigation ul {
+  list-style: none;
+}
+
+.navigation li {
+  margin-bottom: 10px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.navigation a:hover {
+  background-color: #4a5058;
+}
+
+/* 主内容区样式 */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* 首页样式 */
+.home-page {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.bug-types {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.bug-type-card {
+  width: 300px;
+  padding: 20px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.bug-type-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 通用组件样式 */
+button {
+  padding: 10px 15px;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #21a1f1;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* 表单样式 */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* 状态消息样式 */
+.status-message {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* 调试提示样式 */
+.debug-tips {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f0f8ff;
+  border-left: 4px solid #61dafb;
+  border-radius: 0 4px 4px 0;
+}
+
+.debug-tips ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.debug-tips li {
+  margin-bottom: 5px;
+}
+
+/* 加载状态样式 */
+.loading-spinner {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #666;
+}
+
+/* 错误消息样式 */
+.error-message {
+  padding: 15px;
+  background-color: #ffebee;
+  color: #d32f2f;
+  border-radius: 4px;
+  margin: 20px 0;
+}
+
+/* 网络错误页面样式 */
+.data-container {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.refresh-button {
+  margin-bottom: 20px;
+}
+
+/* 功能错误页面样式 */
+.bug-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.buggy-button {
+  padding: 10px 15px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buggy-form {
+  margin-top: 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .App {
+    flex-direction: column;
+  }
+
+  .navigation {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .navigation ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navigation li {
+    margin: 0 5px 5px 0;
+  }
+
+  .navigation a {
+    padding: 8px 12px;
+  }
+
+  .bug-types {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* 新增样式：Bug页面通用样式 */
+.bug-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.bug-page h1 {
+  margin-bottom: 30px;
+  color: #282c34;
+  border-bottom: 2px solid #61dafb;
+  padding-bottom: 10px;
+}
+
+.bug-page h2 {
+  margin: 20px 0;
+  color: #282c34;
+}
+
+.bug-page h3 {
+  margin: 15px 0;
+  color: #4a5058;
+}
+
+/* 标签页样式 */
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tabs button {
+  padding: 10px 15px;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tabs button.active {
+  background-color: #61dafb;
+  border-color: #61dafb;
+  color: white;
+}
+
+.tabs button:hover:not(:disabled) {
+  background-color: #21a1f1;
+  border-color: #21a1f1;
+  color: white;
+}
+
+/* 标签内容样式 */
+.tab-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Bug示例样式 */
+.bug-example {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.bug-example p {
+  margin-bottom: 10px;
+}
+
+.bug-example button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+/* 正确示例消息样式 */
+.correct-message {
+  padding: 10px;
+  background-color: #e8f5e8;
+  color: #2e7d32;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* 代码块样式 */
+pre {
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+code {
+  background-color: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+}
+
+/* 用户卡片样式 */
+.user-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: white;
+  margin: 10px 0;
+}
